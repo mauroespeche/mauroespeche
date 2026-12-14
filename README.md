@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm mauroespeche 👋
 
-<!--
-**mauroespeche/mauroespeche** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build free, Spanish-first open source software for community kitchens and food banks.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Comedor Compartamos](https://github.com/mauroespeche/comedor-compartamos)
+
+Free Spanish first open source software for community kitchens donations expenses volunteers transparency.
+
+- 🍲 Donations and expenses records for community kitchens
+- 🤝 Volunteer coordination
+- 🔍 Public transparency
+- 🌐 Spanish-first, free and open source (MIT)
+
+Latest release: [v0.1.0](https://github.com/mauroespeche/comedor-compartamos/releases/tag/v0.1.0) · Website: https://mauroespeche.github.io/comedor-compartamos/
+
+Contributions, feedback and ideas from community kitchens, food banks, nonprofits and volunteers are welcome through GitHub Issues.
